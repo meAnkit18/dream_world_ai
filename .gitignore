@@ -1,0 +1,42 @@
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# API keys and sensitive data
+data/settings.json
+backend/data/settings.json
+
+# Runtime data (auto-generated world state, images, etc.)
+data/characters/
+data/images/
+data/memories/
+data/messages/
+data/plans/
+data/relationships/
+data/timelines/
+data/worlds/
+
+# Generated knowledge graph output
+graphify-out/
+
+# OS files
+.DS_Store
+Thumbs.db
+/database
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript build artifacts
+backend/dist/
